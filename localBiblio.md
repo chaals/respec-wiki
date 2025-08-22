@@ -14,8 +14,8 @@ var respecConfig = {
       title: "Tremble Puny Villagers",
       href: "https://w3.org/werewolf",
       status: "RSCND",
-      publisher: "W3C",
-    },
-  },
+      publisher: "W3C"
+    }
+  }
 };
 ```
